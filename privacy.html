@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RuleMap · Privacy policy</title>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header>
+  <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#172B4D"/><rect x="7" y="6.5" width="6" height="19" rx="1" fill="#A6D98C"/><path d="M14.75 6.5H20a5 5 0 010 10h-5.25z" fill="#F6C94E"/><path d="M15.25 18.25h4.6L25.5 25.5h-4.6z" fill="#8DBCF2"/></svg>
+  <a href="./">RuleMap</a>
+  <nav aria-label="Pages"><a href="privacy.html" aria-current="page">Privacy</a> <a href="terms.html">Terms</a> <a href="support.html">Support</a></nav>
+</header>
+<main>
+<h1>Privacy policy</h1>
+<p class="meta">Last updated 15 December 2026</p>
+
+<p>RuleMap is an app for Jira, made by Ahmed Osama. It turns an approval policy into a map of who approves each deal, and checks moves in a Jira workflow against the version that is live. This page says what RuleMap stores about people, where, and for how long.</p>
+
+<h2>Where your data lives</h2>
+<p>RuleMap runs on Atlassian Forge. Everything it stores is kept in Atlassian's Forge storage for the Jira site where it is installed. RuleMap has no servers of its own and sends nothing outside Atlassian's platform. Ahmed Osama has no access to the data RuleMap stores on your site.</p>
+
+<h2>What RuleMap stores</h2>
+<ul>
+  <li><b>Approval policies:</b> each version, who published it, and when.</li>
+  <li><b>An activity log:</b> moves RuleMap checked, approvals and declines, requests for approval, published versions, stand-ins and days away, settings and exchange-rate changes. Each entry keeps the values RuleMap saw and the person involved.</li>
+  <li><b>Decisions on each work item:</b> who approved or declined it, under which rule and version, and any comment they wrote.</li>
+  <li><b>Stand-ins and days away</b> that approvers set, with the time zone the days were entered in. Each is deleted within 40 days after it ends.</li>
+  <li><b>Exchange rates</b> an admin enters, with who entered them.</li>
+</ul>
+<p>For people, RuleMap stores only their Atlassian account ID and the display name Jira shows for them, as it was when they acted. It does not store email addresses, avatars, passwords or contact details. It sets no cookies and collects no analytics. For the length of a visit, your browser keeps one note: that the sample space's guide was shown.</p>
+
+<h2>What RuleMap reads from Jira</h2>
+<p>To work out who approves a deal, RuleMap reads the work item fields your policy uses (for example, a deal value and a discount), the item's assignee and reporter, and the members of the groups and project roles your policy names. To send reminders during working hours, it reads each approver's time zone. To add its check to a workflow, an admin asks it to read and update that workflow. It reads all of this through Jira's own permissions.</p>
+
+<h2>Data residency</h2>
+<p>All of the data RuleMap stores is in scope for data residency, and all of it is in Atlassian's Forge hosted storage. Atlassian keeps that storage in the same location as your Jira site, and moves it with your site if an admin moves your data to another location.</p>
+
+<h2>Who can see it</h2>
+<p>People on your Jira site see RuleMap's data through Jira, as their Jira permissions allow: a work item's decisions are shown to people who can see the item, and a space's evidence pack to that space's admins.</p>
+
+<h2>Closed accounts and changed names</h2>
+<p>Once a week, RuleMap reports the account IDs it stores to Atlassian, as Atlassian requires of apps that store personal data. When Atlassian says an account has been closed, RuleMap replaces that person's account ID and name with "Former user" in every record it keeps. The record itself stays, so an approval history remains complete and keeps counting. When Atlassian says a person's details have changed, RuleMap updates the names it stores for them.</p>
+
+<h2>How long it keeps data</h2>
+<p>RuleMap keeps its records while it is installed, except stand-ins and days away, which it deletes within 40 days after they end. When RuleMap is uninstalled, Atlassian keeps its stored data for 28 days and then deletes it (<a href="https://developer.atlassian.com/platform/forge/storage-reference/">Forge storage</a>); a request to recover it must come within 21 days, and deletion follows <a href="https://developer.atlassian.com/platform/forge/storage-reference/hosted-storage-data-lifecycle/">Atlassian's hosted storage data lifecycle</a>.</p>
+
+<h2>Your rights</h2>
+<p>Your Jira site's administrators control RuleMap on your site. To ask about, correct or erase what RuleMap stores about you, contact them: Ahmed Osama has no access to it. For questions about this policy, open an issue at <a href="https://github.com/AhmedOsamaAli/rulemap-site/issues">github.com/AhmedOsamaAli/rulemap-site/issues</a>. Issues are public, so leave out personal details.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the date at the top changes too.</p>
+</main>
+</body>
+</html>
